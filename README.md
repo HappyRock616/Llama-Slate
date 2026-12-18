@@ -46,6 +46,7 @@ scripts\build.bat                      :: builds into build\release and checks e
 powershell -File scripts\selftest.ps1  :: hidden run against pretend servers; presses every button
 powershell -File scripts\snapshot.ps1  :: hidden, read-only run against your real servers
 powershell -File scripts\install.ps1   :: copies the tested build to dist\LlamaSlate
+powershell -File scripts\make-shortcuts.ps1  :: Desktop and Start menu shortcuts
 ```
 
 ## License
