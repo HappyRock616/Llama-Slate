@@ -1,0 +1,22 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+    <qresource prefix="/qt/qml/LlamaSlate">
+        <file alias="qmldir">qml/qmldir</file>
+        <file alias="Main.qml">qml/Main.qml</file>
+        <file alias="Theme.qml">qml/Theme.qml</file>
+        <file alias="Card.qml">qml/Card.qml</file>
+        <file alias="Tag.qml">qml/Tag.qml</file>
+        <file alias="GhostButton.qml">qml/GhostButton.qml</file>
+        <file alias="PrimaryButton.qml">qml/PrimaryButton.qml</file>
+        <file alias="IconButton.qml">qml/IconButton.qml</file>
+        <file alias="Seg.qml">qml/Seg.qml</file>
+        <file alias="Toggle.qml">qml/Toggle.qml</file>
+        <file alias="SectionLabel.qml">qml/SectionLabel.qml</file>
+        <file alias="Bar.qml">qml/Bar.qml</file>
+        <file alias="Stat.qml">qml/Stat.qml</file>
+        <file alias="SlotCard.qml">qml/SlotCard.qml</file>
+        <file alias="Overlay.qml">qml/Overlay.qml</file>
+        <file alias="SettingsScreen.qml">qml/SettingsScreen.qml</file>
+        <file alias="icon.svg">branding/llamaslate-icon.svg</file>
+    </qresource>
+</RCC>

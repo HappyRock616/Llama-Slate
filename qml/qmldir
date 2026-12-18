@@ -1,0 +1,15 @@
+module LlamaSlate
+singleton Theme 1.0 Theme.qml
+Card 1.0 Card.qml
+Tag 1.0 Tag.qml
+GhostButton 1.0 GhostButton.qml
+PrimaryButton 1.0 PrimaryButton.qml
+IconButton 1.0 IconButton.qml
+Seg 1.0 Seg.qml
+Toggle 1.0 Toggle.qml
+SectionLabel 1.0 SectionLabel.qml
+Bar 1.0 Bar.qml
+Stat 1.0 Stat.qml
+SlotCard 1.0 SlotCard.qml
+Overlay 1.0 Overlay.qml
+SettingsScreen 1.0 SettingsScreen.qml
